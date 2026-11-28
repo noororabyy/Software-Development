@@ -14,5 +14,24 @@ public class Main {
 
         System.out.println(auth.register(name, password) ? "Registered" : "Invalid input");
         System.out.println(auth.login(name, password) ? "Login OK" : "Login failed");
+}
+package model;
+
+public class User {
+    private final String username;
+    private final String passwordHash;
+
+    public User(String username, String passwordHash) {
+        this.username = username;
+        this.passwordHash = passwordHash;
+    }
+
+    public String getUsername() { return username; }
+    public String getPasswordHash() { return passwordHash; }
+}
+
+
     }
 }
+
+
